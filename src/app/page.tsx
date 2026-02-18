@@ -77,6 +77,23 @@ export default function Home() {
         }
         isScrollHijacked={scrollState.isScrollHijacked}
       />
+      <div className="fixed bottom-4 right-4 z-50">
+        <a
+          href="https://odin.conorhinchee.com"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="flex items-center gap-2 bg-gray-800/80 backdrop-blur-sm p-2 rounded-lg border border-gray-700 hover:bg-gray-700/80 transition-colors"
+        >
+          <img
+            src="/odin.jpg"
+            alt="Odin Logo"
+            className="w-6 h-6 rounded-full"
+          />
+          <span className="text-sm font-medium text-gray-200">
+            Odin was here
+          </span>
+        </a>
+      </div>
     </div>
   );
 }

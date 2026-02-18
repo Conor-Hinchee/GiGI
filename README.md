@@ -1,5 +1,9 @@
 # GiGi - A vibe coded website
 
+<a href="https://odin.conorhinchee.com">
+  <img src="public/odin.jpg" alt="Odin Was Here" width="50" />
+</a>
+
 Vibe coding is new trend in software development where code is 100% written by Ai and the human just guides the vibes. Vibing is easier when you are listening to GiGi D'agostino's music so this project is dedicated to him, his music and the vibes.
 
 ## Vibe Coding Work Flow
